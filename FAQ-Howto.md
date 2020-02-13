@@ -1,2 +1,2 @@
 # Keyboard Navigation
-![](https://imgur.com/a/iv9AKsm)
+![](https://imgur.com/sozTGTK)
